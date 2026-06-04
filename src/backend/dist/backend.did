@@ -1,0 +1,41 @@
+type SubmitResult = 
+ variant {
+   err: text;
+   ok;
+ };
+type ContactMessage = 
+ record {
+   email: text;
+   id: nat;
+   message: text;
+   name: text;
+   phone: text;
+   subject: text;
+   submittedAt: int;
+ };
+type Announcement = 
+ record {
+   date: text;
+   excerpt: text;
+   id: nat;
+   title: text;
+ };
+type AdmissionInquiry = 
+ record {
+   classInterested: text;
+   email: text;
+   fullName: text;
+   id: nat;
+   message: text;
+   phone: text;
+   submittedAt: int;
+ };
+service : {
+  listAdmissionInquiries: () -> (vec AdmissionInquiry) query;
+  listAnnouncements: () -> (vec Announcement) query;
+  listContactMessages: () -> (vec ContactMessage) query;
+  submitAdmissionInquiry: (fullName: text, email: text, phone: text,
+   classInterested: text, message: text) -> (SubmitResult);
+  submitContactMessage: (name: text, email: text, phone: text, subject: 
+   text, message: text) -> (SubmitResult);
+}

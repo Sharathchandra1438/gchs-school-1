@@ -1,0 +1,28 @@
+{
+  "overview": "A premium, multi-page school website for Gandhi Centenary High School (GCHS) in Sangareddy, established 1969. Features an elegant deep blue, white, and gold design with 7 complete pages, animated counters, gallery with lightbox, inquiry forms, and smooth scroll animations throughout.",
+  "features": [
+    "7-page website: Home, About, Infrastructure, Gallery, Academics, Admissions, Contact",
+    "Premium deep blue, white, and gold color palette with gradients",
+    "Sticky navigation with mobile hamburger menu",
+    "Animated counters (57 Years, 1000+ Students, 50+ Faculty)",
+    "Gallery with category filters and lightbox preview",
+    "Testimonials carousel with auto-rotation",
+    "Admission inquiry form with validation",
+    "Scroll-triggered fade-in animations throughout",
+    "Responsive design for mobile, tablet, and desktop",
+    "News & announcements section",
+    "Faculty showcase with placeholder profiles"
+  ],
+  "category": "education",
+  "tags": [
+    "school",
+    "education",
+    "institutional",
+    "premium",
+    "multi-page",
+    "responsive",
+    "gallery",
+    "admissions"
+  ],
+  "last_updated": "2026-05-04T05:36:18.030Z"
+}

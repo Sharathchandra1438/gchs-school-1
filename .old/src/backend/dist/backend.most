@@ -1,0 +1,47 @@
+// Version: 1.0.0
+type AdmissionInquiry__358788811 =
+  {
+    classInterested : Text;
+    email : Text;
+    fullName : Text;
+    id : Nat;
+    message : Text;
+    phone : Text;
+    submittedAt : Int
+  };
+type Announcement__256050234 =
+  {date : Text; excerpt : Text; id : Nat; title : Text};
+type ContactMessage__400146923 =
+  {
+    email : Text;
+    id : Nat;
+    message : Text;
+    name : Text;
+    phone : Text;
+    subject : Text;
+    submittedAt : Int
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+actor {
+  stable announcements :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Announcement__256050234]];
+      var elementIndex : Nat__490723111
+    };
+  stable contactMessages :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ContactMessage__400146923]];
+      var elementIndex : Nat__490723111
+    };
+  stable inquiries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?AdmissionInquiry__358788811]];
+      var elementIndex : Nat__490723111
+    };
+  stable nextContactId : {var value : Nat};
+  stable nextInquiryId : {var value : Nat}
+};
